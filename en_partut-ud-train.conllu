@@ -988,7 +988,7 @@
 36	or	or	CCONJ	CC	_	38	cc	_	_
 37	"	"	PUNCT	FB	_	38	punct	_	SpaceAfter=No
 38	Screenplay	screenplay	NOUN	S	Number=Sing	27	conj	_	_
-39	based	based	VERB	V	Tense=Past|VerbForm=Part	38	acl	_	_
+39	based	base	VERB	V	Tense=Past|VerbForm=Part	38	acl	_	_
 40	on	on	ADP	E	_	42	case	_	_
 41	original	original	ADJ	A	Degree=Pos	42	amod	_	_
 42	Work	work	NOUN	S	Number=Sing	39	obl	_	_
@@ -13601,7 +13601,7 @@
 4	and	and	CCONJ	CC	_	8	cc	_	_
 5	text	text	NOUN	S	Number=Sing	7	nmod:unmarked	_	SpaceAfter=No
 6	-	-	PUNCT	FF	_	7	punct	_	SpaceAfter=No
-7	based	based	VERB	V	Tense=Past|VerbForm=Part	8	amod	_	_
+7	based	base	VERB	V	Tense=Past|VerbForm=Part	8	amod	_	_
 8	adverts	advert	NOUN	S	Number=Plur	3	conj	_	_
 9	and	and	CCONJ	CC	_	10	cc	_	_
 10	use	use	VERB	V	Mood=Imp|Person=3|Tense=Pres|VerbForm=Fin	1	conj	_	_
@@ -13875,7 +13875,7 @@
 5	our	us	DET	AP	Poss=Yes|PronType=Prs	9	nmod:poss	_	_
 6	auction	auction	NOUN	S	Number=Sing	8	nmod:unmarked	_	SpaceAfter=No
 7	-	-	PUNCT	FF	_	8	punct	_	SpaceAfter=No
-8	based	based	VERB	V	Tense=Past|VerbForm=Part	9	amod	_	_
+8	based	base	VERB	V	Tense=Past|VerbForm=Part	9	amod	_	_
 9	system	system	NOUN	S	Number=Sing	3	nmod	_	_
 10	provided	provide	VERB	V	Mood=Ind|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 11	guidance	guidance	NOUN	S	Number=Sing	10	obj	_	_
@@ -13886,7 +13886,7 @@
 16	hone	hone	VERB	V	VerbForm=Inf	13	xcomp	_	_
 17	advert	advert	VERB	V	Mood=Ind|Number=Plur|Tense=Pres|VerbForm=Fin	18	acl	_	_
 18	effectiveness	effectiveness	NOUN	S	Number=Sing	16	obj	_	_
-19	based	based	VERB	V	Tense=Past|VerbForm=Part	24	case	_	_
+19	based	base	VERB	V	Tense=Past|VerbForm=Part	24	case	_	_
 20	on	on	ADP	E	_	24	case	_	_
 21	their	their	DET	AP	Poss=Yes|PronType=Prs	24	nmod:poss	_	_
 22	various	various	ADJ	A	Degree=Pos	24	amod	_	_
@@ -15159,7 +15159,7 @@
 29	introduce	introduce	VERB	V	VerbForm=Inf	11	conj	_	_
 30	new	new	ADJ	A	Degree=Pos	31	amod	_	_
 31	ones	one	PRON	PE	Number=Plur|Person=3|PronType=Prs	29	obj	_	_
-32	based	based	VERB	V	Tense=Past|VerbForm=Part	31	acl	_	_
+32	based	base	VERB	V	Tense=Past|VerbForm=Part	31	acl	_	_
 33	on	on	ADP	E	_	36	case	_	_
 34	new	new	ADJ	A	Degree=Pos	36	amod	_	_
 35	scientific	scientific	ADJ	A	Degree=Pos	36	amod	_	_
@@ -18074,7 +18074,7 @@
 
 # sent_id = en_partut-ud-665
 # text = Based on questionnaires to organisers and participants, as well as discussions with stake holders, he reached the following main conclusions [6]:
-1	Based	based	VERB	V	Tense=Past|VerbForm=Part	3	case	_	_
+1	Based	base	VERB	V	Tense=Past|VerbForm=Part	3	case	_	_
 2	on	on	ADP	E	_	3	case	_	_
 3	questionnaires	questionnaire	NOUN	S	Number=Plur	18	obl	_	_
 4	to	to	ADP	E	_	5	case	_	_
@@ -18650,7 +18650,7 @@
 
 # sent_id = en_partut-ud-686
 # text = Based on these statistics/forecasts, the overall level of commitments during the period 2002-2005 will reach 80% of the initial reference amount.
-1	Based	based	VERB	V	Tense=Past|VerbForm=Part	4	case	_	_
+1	Based	base	VERB	V	Tense=Past|VerbForm=Part	4	case	_	_
 2	on	on	ADP	E	_	4	case	_	_
 3	these	this	DET	DD	Number=Plur|PronType=Dem	4	det	_	_
 4	statistics	statistic	NOUN	S	Number=Plur	20	obl	_	SpaceAfter=No
@@ -19915,7 +19915,7 @@
 19	Pericles	Pericles	PROPN	SP	_	20	nmod	_	_
 20	programme	programme	NOUN	S	Number=Sing	17	obj	_	SpaceAfter=No
 21	,	,	PUNCT	FF	_	17	punct	_	_
-22	based	based	VERB	V	Tense=Past|VerbForm=Part	25	case	_	_
+22	based	base	VERB	V	Tense=Past|VerbForm=Part	25	case	_	_
 23	on	on	ADP	E	_	25	case	_	_
 24	the	the	DET	RD	Definite=Def|PronType=Art	25	det	_	_
 25	need	need	NOUN	S	Number=Sing	17	obl	_	_
@@ -22206,7 +22206,7 @@
 40	turned	turn	VERB	V	Mood=Ind|Person=3|Tense=Past|VerbForm=Fin	38	advcl	_	_
 41	lead	lead	NOUN	S	Number=Sing	44	nmod:unmarked	_	SpaceAfter=No
 42	-	-	PUNCT	FF	_	43	punct	_	SpaceAfter=No
-43	based	based	VERB	V	Tense=Past|VerbForm=Part	41	amod	_	_
+43	based	base	VERB	V	Tense=Past|VerbForm=Part	41	amod	_	_
 44	paints	paint	NOUN	S	Number=Plur	45	nmod	_	_
 45	black	black	NOUN	S	Number=Sing	40	obj	_	SpaceAfter=No
 46	"	"	PUNCT	FB	_	38	punct	_	SpaceAfter=No
@@ -26179,7 +26179,7 @@
 26	other	other	ADJ	A	Degree=Pos	29	amod	_	_
 27	EU	EU	PROPN	SP	_	29	nmod:unmarked	_	SpaceAfter=No
 28	-	-	PUNCT	FF	_	29	punct	_	SpaceAfter=No
-29	based	based	VERB	V	Tense=Past|VerbForm=Part	24	conj	_	_
+29	based	base	VERB	V	Tense=Past|VerbForm=Part	24	conj	_	_
 30	companies	company	NOUN	S	Number=Plur	22	nmod	_	SpaceAfter=No
 31	,	,	PUNCT	FF	_	30	punct	_	_
 32	which	which	PRON	PR	PronType=Rel	33	nsubj	_	_
@@ -30215,12 +30215,12 @@
 6	-	-	PUNCT	FF	_	7	punct	_	SpaceAfter=No
 7	message	message	NOUN	S	Number=Sing	9	nmod:unmarked	_	SpaceAfter=No
 8	-	-	PUNCT	FF	_	9	punct	_	SpaceAfter=No
-9	based	based	VERB	V	Tense=Past|VerbForm=Part	10	amod	_	_
+9	based	base	VERB	V	Tense=Past|VerbForm=Part	10	amod	_	_
 10	initiatives	initiative	NOUN	S	Number=Plur	3	conj	_	SpaceAfter=No
 11	,	,	PUNCT	FF	_	16	punct	_	_
 12	school	school	NOUN	S	Number=Sing	14	nmod:unmarked	_	SpaceAfter=No
 13	-	-	PUNCT	FF	_	14	punct	_	SpaceAfter=No
-14	based	based	VERB	V	Tense=Past|VerbForm=Part	16	amod	_	_
+14	based	base	VERB	V	Tense=Past|VerbForm=Part	16	amod	_	_
 15	food	food	NOUN	S	Number=Sing	16	nmod	_	_
 16	programs	program	NOUN	S	Number=Plur	3	conj	_	SpaceAfter=No
 17	,	,	PUNCT	FF	_	21	punct	_	_
@@ -34563,7 +34563,7 @@
 10	new	new	ADJ	A	Degree=Pos	12	amod	_	_
 11	constitutional	constitutional	ADJ	A	Degree=Pos	12	amod	_	_
 12	order	order	NOUN	S	Number=Sing	8	obj	_	_
-13	based	based	VERB	V	Tense=Past|VerbForm=Part	12	acl	_	_
+13	based	base	VERB	V	Tense=Past|VerbForm=Part	12	acl	_	_
 14	on	on	ADP	E	_	17	case	_	_
 15	the	the	DET	RD	Definite=Def|PronType=Art	17	det	_	_
 16	Big	big	ADJ	A	Degree=Pos	17	amod	_	_
@@ -35215,7 +35215,7 @@
 16	a	a	DET	RI	Definite=Ind|Number=Sing|PronType=Art	21	det	_	_
 17	science	science	NOUN	S	Number=Sing	19	nmod:unmarked	_	SpaceAfter=No
 18	-	-	PUNCT	FF	_	19	punct	_	SpaceAfter=No
-19	based	based	VERB	V	Tense=Past|VerbForm=Part	21	amod	_	_
+19	based	base	VERB	V	Tense=Past|VerbForm=Part	21	amod	_	_
 20	risk	risk	NOUN	S	Number=Sing	21	nmod	_	_
 21	analysis	analysis	NOUN	S	Number=Sing	15	obj	_	SpaceAfter=No
 22	.	.	PUNCT	FS	_	15	punct	_	_
@@ -35313,7 +35313,7 @@
 22	"	"	PUNCT	FB	_	29	punct	_	SpaceAfter=No
 23	science	science	NOUN	S	Number=Sing	25	nmod:unmarked	_	SpaceAfter=No
 24	-	-	PUNCT	FF	_	25	punct	_	SpaceAfter=No
-25	based	based	VERB	V	Tense=Past|VerbForm=Part	29	amod	_	SpaceAfter=No
+25	based	base	VERB	V	Tense=Past|VerbForm=Part	29	amod	_	SpaceAfter=No
 26	,	,	PUNCT	FF	_	27	punct	_	_
 27	case-by-case	case-by-case	ADJ	A	Degree=Pos	25	conj	_	_
 28	targeted	targeted	ADJ	A	Degree=Pos	29	amod	_	_
@@ -37498,7 +37498,7 @@
 13	Le	Le	DET	RD	PronType=Art	14	det	_	_
 14	Corsaire	Corsaire	X	X	_	12	xcomp	_	SpaceAfter=No
 15	,	,	PUNCT	FF	_	11	punct	_	_
-16	based	based	VERB	V	Tense=Past|VerbForm=Part	11	acl	_	_
+16	based	base	VERB	V	Tense=Past|VerbForm=Part	11	acl	_	_
 17	on	on	ADP	E	_	22	case	_	_
 18	Lord	Lord	PROPN	SP	_	19	nmod:desc	_	_
 19-20	Byron's	_	_	_	_	_	_	_	_
@@ -38372,7 +38372,7 @@
 22	was	be	AUX	V	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	24	cop	_	_
 23	a	a	DET	RI	Definite=Ind|Number=Sing|PronType=Art	24	det	_	_
 24	choice	choice	NOUN	S	Number=Sing	6	conj	_	_
-25	based	based	VERB	V	Tense=Past|VerbForm=Part	24	acl	_	_
+25	based	base	VERB	V	Tense=Past|VerbForm=Part	24	acl	_	_
 26	on	on	ADP	E	_	27	case	_	_
 27	skill	skill	NOUN	S	Number=Sing	25	obl	_	SpaceAfter=No
 28	,	,	PUNCT	FF	_	30	punct	_	_
@@ -39819,7 +39819,7 @@
 1	"	"	PUNCT	FB	_	4	punct	_	SpaceAfter=No
 2	Waclaw	Waclaw	PROPN	SP	_	4	nsubj	_	_
 3	Hanski	Hanski	PROPN	SP	_	2	flat	_	_
-4	died	died	VERB	V	Mood=Ind|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+4	died	die	VERB	V	Mood=Ind|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 5	in	in	ADP	E	_	6	case	_	_
 6	1841	1841	NUM	N	NumType=Card	4	obl	_	SpaceAfter=No
 7	,	,	PUNCT	FF	_	15	punct	_	_
@@ -42596,7 +42596,7 @@
 37	education	education	NOUN	S	Number=Sing	34	obj	_	_
 38	in	in	ADP	E	_	39	case	_	_
 39	grammar	grammar	NOUN	S	Number=Sing	37	nmod	_	_
-40	based	based	VERB	V	Tense=Past|VerbForm=Part	37	amod	_	_
+40	based	base	VERB	V	Tense=Past|VerbForm=Part	37	amod	_	_
 41	upon	upon	ADP	E	_	44	case	_	_
 42	Latin	latin	ADJ	A	Degree=Pos	44	amod	_	_
 43	classical	classic	ADJ	A	Degree=Pos	44	amod	_	_
@@ -42769,7 +42769,7 @@
 # sent_id = en_partut-ud-1837
 # text = Hamnet died of unknown causes at the age of 11 and was buried 11 August 1596.
 1	Hamnet	Hamnet	PROPN	SP	_	2	nsubj	_	_
-2	died	died	VERB	V	Mood=Ind|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+2	died	die	VERB	V	Mood=Ind|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 3	of	of	ADP	E	_	5	case	_	_
 4	unknown	unknown	ADJ	A	Degree=Pos	5	amod	_	_
 5	causes	cause	NOUN	S	Number=Plur	2	obl	_	_
@@ -44059,7 +44059,7 @@
 # sent_id = en_partut-ud-1888
 # text = Shakespeare died on 23 April 1616 and was survived by his wife and two daughters.
 1	Shakespeare	Shakespeare	PROPN	SP	_	2	nsubj	_	_
-2	died	died	VERB	V	Mood=Ind|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+2	died	die	VERB	V	Mood=Ind|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
 3	on	on	ADP	E	_	4	case	_	_
 4	23	23	NUM	N	NumType=Card	2	obl	_	_
 5	April	April	PROPN	SP	_	4	nmod:unmarked	_	_
@@ -44148,7 +44148,7 @@
 21	,	,	PUNCT	FF	_	24	punct	_	_
 22	who	who	PRON	PR	PronType=Rel	24	nsubj	_	_
 23	had	have	AUX	VA	Mood=Ind|Person=3|Tense=Past|VerbForm=Fin	24	aux	_	_
-24	died	died	VERB	V	Tense=Past|VerbForm=Part	19	acl:relcl	_	_
+24	died	die	VERB	V	Tense=Past|VerbForm=Part	19	acl:relcl	_	_
 25	during	during	ADP	E	_	26	case	_	_
 26	childbirth	childbirth	NOUN	S	Number=Sing	24	obl	_	SpaceAfter=No
 27	.	.	PUNCT	FS	_	11	punct	_	_
@@ -44234,7 +44234,7 @@
 7	all	all	PRON	PI	PronType=Ind	10	nsubj	_	_
 8	of	of	ADP	E	_	9	case	_	_
 9	whom	who	PRON	PR	PronType=Rel	7	nmod	_	_
-10	died	died	VERB	V	Mood=Ind|Person=3|Tense=Past|VerbForm=Fin	5	acl:relcl	_	_
+10	died	die	VERB	V	Mood=Ind|Person=3|Tense=Past|VerbForm=Fin	5	acl:relcl	_	_
 11	without	without	ADP	E	_	12	mark	_	_
 12	marrying	marry	VERB	V	VerbForm=Ger	10	advcl	_	SpaceAfter=No
 13	.	.	PUNCT	FS	_	3	punct	_	_
