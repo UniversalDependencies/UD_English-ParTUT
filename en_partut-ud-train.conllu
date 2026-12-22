@@ -44253,9 +44253,9 @@
 10	married	marry	VERB	V	Mood=Ind|Person=3|Tense=Past|VerbForm=Fin	7	acl:relcl	_	_
 11	twice	twice	ADV	B	_	10	advmod	_	_
 12	but	but	CCONJ	CC	_	13	cc	_	_
-13	died	died	NOUN	S	Number=Sing	10	conj	_	_
+13	died	die	VERB	V	Mood=Ind|Person=3|Tense=Past|VerbForm=Fin	10	conj	_	_
 14	without	without	ADP	E	_	15	case	_	_
-15	children	child	NOUN	S	Number=Plur	13	nmod	_	_
+15	children	child	NOUN	S	Number=Plur	13	obl	_	_
 16	in	in	ADP	E	_	17	case	_	_
 17	1670	1670	NUM	N	NumType=Card	13	obl	_	SpaceAfter=No
 18	,	,	PUNCT	FF	_	19	punct	_	_
