@@ -3033,7 +3033,7 @@
 4	that	that	SCONJ	CS	_	27	mark	_	_
 5	most	most	PRON	P	PronType=Ind	27	nsubj	_	_
 6	of	of	ADP	E	_	11	case	_	_
-7	the	the	DET	RD	Definite=Def|PronType=Art	11	det	_	_
+7	the	the	DET	RD	Definite=Def|PronType=Art	8	det	_	_
 8-9	symposium's	_	_	_	_	_	_	_	_
 8	symposium	symposium	NOUN	S	Number=Sing	11	nmod:poss	_	_
 9	's	's	PART	PART	_	8	case	_	_

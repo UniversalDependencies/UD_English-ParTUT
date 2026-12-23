@@ -3858,7 +3858,7 @@
 4	to	to	PART	PART	_	5	mark	_	_
 5	vote	vote	VERB	V	VerbForm=Inf	3	xcomp	_	_
 6	on	on	ADP	E	_	13	case	_	_
-7	the	the	DET	RD	Definite=Def|PronType=Art	13	det	_	_
+7	the	the	DET	RD	Definite=Def|PronType=Art	11	det	_	_
 8	PPE	PPE	PROPN	SP	_	11	nmod	_	SpaceAfter=No
 9	-	-	PUNCT	FF	_	8	punct	_	SpaceAfter=No
 10	DE	DE	PROPN	SP	_	8	flat	_	_
@@ -9085,7 +9085,7 @@
 39	years	year	NOUN	S	Number=Plur	31	obl	_	SpaceAfter=No
 40	,	,	PUNCT	FF	_	31	punct	_	_
 41	and	and	CCONJ	CC	_	48	cc	_	_
-42	the	the	DET	RD	Definite=Def|PronType=Art	48	det	_	_
+42	the	the	DET	RD	Definite=Def|PronType=Art	44	det	_	_
 43	Member	member	NOUN	S	Number=Sing	44	compound	_	_
 44-45	States'	_	_	_	_	_	_	_	_
 44	States	state	NOUN	S	Number=Plur	48	nmod:poss	_	_
@@ -25213,7 +25213,7 @@
 11	International	international	ADJ	A	Degree=Pos	12	amod	_	_
 12	Settlements	settlement	NOUN	S	Number=Plur	9	nmod	_	_
 13	–	–	PUNCT	FB	_	19	punct	_	_
-14	the	the	DET	RD	Definite=Def|PronType=Art	19	det	_	_
+14	the	the	DET	RD	Definite=Def|PronType=Art	16	det	_	_
 15	central	central	ADJ	A	Degree=Pos	16	amod	_	_
 16-17	banks'	_	_	_	_	_	_	_	_
 16	banks	bank	NOUN	S	Number=Plur	19	nmod:poss	_	_
@@ -34264,7 +34264,7 @@
 16	regions	region	NOUN	S	Number=Plur	12	obj	_	_
 17	into	into	ADP	E	_	18	mark	_	_
 18	vetoing	veto	VERB	V	VerbForm=Ger	12	advcl	_	_
-19	the	the	DET	RD	Definite=Def|PronType=Art	23	det	_	_
+19	the	the	DET	RD	Definite=Def|PronType=Art	20	det	_	_
 20-21	country's	_	_	_	_	_	_	_	_
 20	country	country	NOUN	S	Number=Sing	23	nmod:poss	_	_
 21	's	's	PART	PART	_	20	case	_	_
@@ -38581,8 +38581,8 @@
 8	De	De	X	SW	Foreign=Yes	6	flat:foreign	_	_
 9	Chagrin	Chagrin	X	SW	Foreign=Yes	6	flat:foreign	_	_
 10	(	(	PUNCT	FB	_	15	punct	_	SpaceAfter=No
-11	The	the	DET	RD	Definite=Def|PronType=Art	15	det	_	_
-12	Wild	wild	ADJ	A	Degree=Pos	15	amod	_	_
+11	The	the	DET	RD	Definite=Def|PronType=Art	13	det	_	_
+12	Wild	wild	ADJ	A	Degree=Pos	13	amod	_	_
 13-14	Ass's	_	_	_	_	_	_	_	_
 13	Ass	ass	NOUN	S	Number=Sing	15	nmod:poss	_	_
 14	's	's	PART	PART	_	13	case	_	_
@@ -42470,7 +42470,7 @@
 7	traced	trace	VERB	V	Tense=Past|VerbForm=Part	2	acl:relcl	_	_
 8	back	back	ADV	B	_	7	advmod	_	_
 9	to	to	ADP	E	_	16	case	_	_
-10	an	a	DET	RI	Definite=Ind|Number=Sing|PronType=Art	16	det	_	_
+10	an	a	DET	RI	Definite=Ind|Number=Sing|PronType=Art	14	det	_	_
 11	18th	18th	ADJ	A	Degree=Pos|NumForm=Combi|NumType=Ord	13	amod	_	SpaceAfter=No
 12	-	-	PUNCT	FF	_	11	punct	_	SpaceAfter=No
 13	century	century	NOUN	S	Number=Sing	14	nmod	_	_
@@ -43840,7 +43840,7 @@
 26	Henry	Henry	PROPN	SP	_	16	obl	_	_
 27	Evans	Evans	PROPN	SP	_	26	flat	_	SpaceAfter=No
 28	,	,	PUNCT	FF	_	16	punct	_	_
-29	the	the	DET	RD	Definite=Def|PronType=Art	32	det	_	_
+29	the	the	DET	RD	Definite=Def|PronType=Art	30	det	_	_
 30-31	King's	_	_	_	_	_	_	_	_
 30	King	king	NOUN	S	Number=Sing	32	nmod:poss	_	_
 31	's	's	PART	PART	_	30	case	_	_
