@@ -1355,7 +1355,7 @@
 7	early	early	ADJ	A	Degree=Pos	8	amod	_	_
 8	1990s	1990s	NOUN	S	Number=Ptan|NumForm=Combi|NumType=Card	3	obl	_	SpaceAfter=No
 9	,	,	PUNCT	FF	_	3	punct	_	_
-10	that	that	DET	DD	Number=Sing|PronType=Dem	16	det	_	_
+10	that	that	SCONJ	CS	_	16	mark	_	_
 11	mycelium	mycelium	NOUN	S	Number=Sing	16	nsubj	_	_
 12	is	be	AUX	V	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	cop	_	_
 13-14	Earth's	_	_	_	_	_	_	_	_
