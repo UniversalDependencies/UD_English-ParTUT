@@ -623,7 +623,7 @@
 16	took	take	VERB	V	Mood=Ind|Person=3|Tense=Past|VerbForm=Fin	3	conj	_	_
 17	account	account	NOUN	S	Number=Sing	16	obj	_	_
 18	of	of	ADP	E	_	19	case	_	_
-19	many	many	ADJ	A	Degree=Pos	16	amod	_	_
+19	many	many	ADJ	A	Degree=Pos	17	nmod	_	_
 20	of	of	ADP	E	_	22	case	_	_
 21	the	the	DET	RD	Definite=Def|PronType=Art	22	det	_	_
 22	amendments	amendment	NOUN	S	Number=Plur	19	obl	_	_
@@ -1183,11 +1183,11 @@
 3	shall	shall	AUX	VM	Mood=Ind|Person=3|Tense=Pres|VerbForm=Fin	5	aux	_	_
 4	be	be	AUX	VA	VerbForm=Inf	5	aux:pass	_	_
 5	ratified	ratify	VERB	V	Tense=Past|VerbForm=Part	0	root	_	_
-6	by	by	ADP	E	_	9	case	_	_
-7	the	the	DET	RD	Definite=Def|PronType=Art	9	det	_	_
-8	High	high	ADJ	A	Degree=Pos	9	amod	_	_
-9	Contracting	Contracting	PROPN	SP	_	5	obl	_	_
-10	Parties	Parties	PROPN	SP	_	9	flat	_	_
+6	by	by	ADP	E	_	10	case	_	_
+7	the	the	DET	RD	Definite=Def|PronType=Art	10	det	_	_
+8	High	high	ADJ	A	Degree=Pos	10	amod	_	_
+9	Contracting	Contracting	PROPN	SP	_	10	amod	_	_
+10	Parties	Parties	PROPN	SP	_	5	obl	_	_
 11	in	in	ADP	E	_	12	case	_	_
 12	accordance	accordance	NOUN	S	Number=Sing	5	obl	_	_
 13	with	with	ADP	E	_	17	case	_	_
@@ -1320,12 +1320,12 @@
 10	Europe	Europe	PROPN	SP	_	8	nmod	_	_
 11	drawn	draw	VERB	V	Tense=Past|VerbForm=Part	2	acl	_	_
 12	up	up	ADP	E	_	11	compound:prt	_	_
-13	in	in	ADP	E	_	15	case	_	_
-14	the	the	DET	RD	Definite=Def|PronType=Art	15	det	_	_
-15	Bulgarian	Bulgarian	PROPN	SP	_	11	obl	_	_
-16	and	and	CCONJ	CC	_	18	cc	_	_
-17	Romanian	Romanian	PROPN	SP	_	18	nmod	_	_
-18	languages	language	NOUN	S	Number=Plur	15	conj	_	_
+13	in	in	ADP	E	_	18	case	_	_
+14	the	the	DET	RD	Definite=Def|PronType=Art	18	det	_	_
+15	Bulgarian	Bulgarian	PROPN	SP	_	18	nmod	_	_
+16	and	and	CCONJ	CC	_	17	cc	_	_
+17	Romanian	Romanian	PROPN	SP	_	15	conj	_	_
+18	languages	language	NOUN	S	Number=Plur	11	obl	_	_
 19	shall	shall	AUX	VM	Mood=Ind|Person=3|Tense=Pres|VerbForm=Fin	21	aux	_	_
 20	be	be	AUX	VA	VerbForm=Inf	21	aux:pass	_	_
 21	annexed	annex	VERB	V	Tense=Past|VerbForm=Part	0	root	_	_
@@ -2971,8 +2971,8 @@
 # sent_id = en_partut-ud-1212
 # text = Though the likely answer is yes, the downside risks seem higher than they did a few decades ago.
 1	Though	though	SCONJ	CS	_	6	mark	_	_
-2	the	the	DET	RD	Definite=Def|PronType=Art	6	det	_	_
-3	likely	likely	ADJ	A	Degree=Pos	6	amod	_	_
+2	the	the	DET	RD	Definite=Def|PronType=Art	4	det	_	_
+3	likely	likely	ADJ	A	Degree=Pos	4	amod	_	_
 4	answer	answer	NOUN	S	Number=Sing	6	nsubj	_	_
 5	is	be	AUX	V	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
 6	yes	yes	INTJ	_	_	11	advcl	_	SpaceAfter=No
@@ -3591,8 +3591,8 @@
 4	with	with	ADP	E	_	6	case	_	_
 5	the	the	DET	RD	Definite=Def|PronType=Art	6	det	_	_
 6	people	people	NOUN	S	Number=Plur	3	obl	_	_
-7	around	around	ADV	B	_	6	advmod	_	_
-8	him	he	PRON	PE	Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	obj	_	SpaceAfter=No
+7	around	around	ADP	E	_	8	case	_	_
+8	him	he	PRON	PE	Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	nmod	_	SpaceAfter=No
 9	,	,	PUNCT	FF	_	3	punct	_	_
 10	Balzac	Balzac	PROPN	SP	_	11	nsubj	_	_
 11	studied	study	VERB	V	Mood=Ind|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
@@ -3606,10 +3606,10 @@
 19	remote	remote	ADJ	A	Degree=Pos	20	amod	_	_
 20	locations	location	NOUN	S	Number=Plur	17	obl	_	_
 21	and	and	CCONJ	CC	_	22	cc	_	_
-22	surveying	survey	VERB	V	VerbForm=Ger	20	conj	_	_
+22	surveying	survey	VERB	V	VerbForm=Ger	17	conj	_	_
 23	notes	note	NOUN	S	Number=Plur	22	obj	_	_
-24	that	that	PRON	PR	PronType=Rel	27	nsubj	_	_
-25	he	he	PRON	PE	Gender=Masc|Number=Sing|Person=3|PronType=Prs	27	xcomp	_	_
+24	that	that	PRON	PR	PronType=Rel	27	obj	_	_
+25	he	he	PRON	PE	Gender=Masc|Number=Sing|Person=3|PronType=Prs	27	nsubj	_	_
 26	had	have	AUX	VA	Mood=Ind|Person=3|Tense=Past|VerbForm=Fin	27	aux	_	_
 27	made	make	VERB	V	Tense=Past|VerbForm=Part	23	acl:relcl	_	_
 28	on	on	ADP	E	_	30	case	_	_

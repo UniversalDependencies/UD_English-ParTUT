@@ -4715,7 +4715,7 @@
 28	is	be	AUX	V	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	29	cop	_	_
 29	concerned	concerned	ADJ	A	Degree=Pos	32	advcl	_	SpaceAfter=No
 30	,	,	PUNCT	FF	_	29	punct	_	_
-31	there	there	PRON	_	PronType=Dem	29	expl	_	_
+31	there	there	PRON	_	PronType=Dem	32	expl	_	_
 32	is	be	VERB	V	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	acl	_	_
 33	still	still	ADV	B	_	32	advmod	_	_
 34	much	much	ADV	B	_	35	advmod	_	_
@@ -43445,7 +43445,7 @@
 3	,	,	PUNCT	FF	_	2	punct	_	_
 4	he	he	PRON	PE	Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	_
 5	bought	buy	VERB	V	Mood=Ind|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
-6	the	the	DET	RD	Definite=Def|PronType=Art	7	det	_	_
+6	the	the	DET	RD	Definite=Def|PronType=Art	10	det	_	_
 7	second	second	PRON	NO	NumType=Ord|PronType=Ind	10	amod	_	SpaceAfter=No
 8	-	-	PUNCT	FF	_	9	punct	_	SpaceAfter=No
 9	largest	largest	ADJ	A	Degree=Sup	10	amod	_	_
@@ -48038,7 +48038,7 @@
 10	the	the	DET	RD	Definite=Def|PronType=Art	11	det	_	_
 11	end	end	NOUN	S	Number=Sing	3	conj	_	_
 12	of	of	ADP	E	_	14	case	_	_
-13	the	the	DET	RD	Definite=Def|PronType=Art	14	det	_	_
+13	the	the	DET	RD	Definite=Def|PronType=Art	15	det	_	_
 14	17th	17th	ADJ	A	Degree=Pos|NumForm=Combi|NumType=Ord	15	amod	_	_
 15	century	century	NOUN	S	Number=Sing	11	nmod	_	SpaceAfter=No
 16	,	,	PUNCT	FF	_	15	punct	_	_
